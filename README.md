@@ -201,13 +201,10 @@ export SUBENUM_PUREDNS=/path/to/puredns
 export SUBENUM_SHUFFLEDNS=/path/to/shuffledns
 export SUBENUM_ALTERX=/path/to/alterx
 export SUBENUM_FFUF=/path/to/ffuf
-export SUBENUM_GITHUB-SUBDOMAINS=/path/to/github-subdomains
 export SUBENUM_SUBLIST3R=/path/to/Sublist3r.py
 export SUBENUM_TUGARECON=/path/to/tugarecon.py
 export SUBENUM_DEEPSUBS=/path/to/deepsubs.py
 ```
-
-Environment variable names are derived from tool names with uppercase letters and hyphen replacement; for example, `github-subdomains` becomes `SUBENUM_GITHUB-SUBDOMAINS` in the table above.
 
 ## Options
 
